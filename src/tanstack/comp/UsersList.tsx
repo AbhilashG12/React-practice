@@ -12,8 +12,8 @@ const UsersList = () => {
   return (
     <div>
       {isFetching && <Fetching/>}
-      {data.map((user : {id:number,name:string})=>(
-        <div className="border p-5 h-20 w-40" key={user.id}>{user.name}</div>
+      {data.map((user : {id:number,username:string})=>(
+        <div className="border p-5 h-20 w-40" key={user.id}>{user.username}</div>
       ))}
     </div>
   )

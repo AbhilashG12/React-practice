@@ -4,7 +4,8 @@
 // import ContextHook from "./ContextHook"
 
 import { CreateUser } from "./tanstack/comp/CreateUser"
-import UsersList from "./tanstack/comp/UsersList"
+// import UsersList from "./tanstack/comp/UsersList"
+import UsersTable from "./tanstack/comp/UsersTable"
 
 
 const App = () => {
@@ -17,7 +18,8 @@ const App = () => {
     //   </div>
     // </ContextHook>
     <div className="flex">
-      <UsersList/>
+      {/* <UsersList/> */}
+      <UsersTable/>
       <CreateUser/>
     </div>
   )

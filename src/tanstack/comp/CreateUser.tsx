@@ -6,7 +6,7 @@ export const CreateUser = () => {
   return (
     <button
       className="border p-3 rounded-xl bg-blue-300 cursor-pointer hover:bg-blue-400 h-20"
-      onClick={() => mutate({ name: "Abhilash" })}
+      onClick={() => mutate({ username: "Abhilash" })}
       disabled={isPending}
     >
       Add User
